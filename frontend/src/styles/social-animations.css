@@ -1,0 +1,178 @@
+/* ─────────────────────────────────────────────────────── */
+/* Friend Orbit Animations                               */
+/* ─────────────────────────────────────────────────────── */
+
+@keyframes orbit-inner {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbit-outer {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.orbit-inner {
+  animation: orbit-inner 20s linear infinite;
+  will-change: transform;
+}
+
+.orbit-outer {
+  animation: orbit-outer 35s linear infinite reverse;
+  will-change: transform;
+}
+
+/* ─────────────────────────────────────────────────────── */
+/* Flame Flicker Animation                               */
+/* ─────────────────────────────────────────────────────── */
+
+@keyframes flame-flicker {
+  0%, 100% {
+    opacity: 0.85;
+    transform: scaleX(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+.flame-flicker {
+  animation: flame-flicker 1.5s ease-in-out infinite;
+}
+
+/* ─────────────────────────────────────────────────────── */
+/* Online Pulse Animation                                */
+/* ─────────────────────────────────────────────────────── */
+
+@keyframes online-pulse {
+  0% {
+    box-shadow: 0 0 0 0px rgba(124, 247, 181, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(124, 247, 181, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0px rgba(124, 247, 181, 0);
+  }
+}
+
+.online-pulse {
+  animation: online-pulse 2s ease-out infinite;
+}
+
+/* ─────────────────────────────────────────────────────── */
+/* Gold Glow for Top Streak                              */
+/* ─────────────────────────────────────────────────────── */
+
+@keyframes gold-glow {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+  }
+}
+
+.gold-glow {
+  animation: gold-glow 2s ease-in-out infinite;
+}
+
+/* ─────────────────────────────────────────────────────── */
+/* Glass and Gradient Effects                            */
+/* ─────────────────────────────────────────────────────── */
+
+.glass-card {
+  background: rgba(139, 92, 246, 0.05);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(139, 92, 246, 0.1);
+}
+
+.gradient-cosmic {
+  background: linear-gradient(135deg, #B366FF 0%, #FF1493 50%, #7C6FF7 100%);
+}
+
+.gradient-cosmic-text {
+  background: linear-gradient(135deg, #B366FF 0%, #FF1493 50%, #7C6FF7 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ─────────────────────────────────────────────────────── */
+/* Theme Colors                                          */
+/* ─────────────────────────────────────────────────────── */
+
+.text-cosmic-cyan {
+  color: rgb(124, 111, 247);
+}
+
+.text-cosmic-gold {
+  color: rgb(255, 215, 0);
+}
+
+.text-cosmic-green {
+  color: rgb(124, 247, 181);
+}
+
+.bg-cosmic-green {
+  background-color: rgb(124, 247, 181);
+}
+
+.bg-cosmic-gold {
+  background-color: rgb(255, 215, 0);
+}
+
+/* ─────────────────────────────────────────────────────── */
+/* Nebula Background Glow                                */
+/* ─────────────────────────────────────────────────────── */
+
+.nebula-glow {
+  position: relative;
+  background: radial-gradient(
+    ellipse at 50% 0%,
+    rgba(124, 111, 247, 0.1) 0%,
+    transparent 70%
+  );
+}
+
+/* ─────────────────────────────────────────────────────── */
+/* Scrollbar Styling                                      */
+/* ─────────────────────────────────────────────────────── */
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Horizontal scrollable containers */
+.overflow-x-auto::-webkit-scrollbar {
+  height: 6px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.3);
+  border-radius: 3px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 92, 246, 0.5);
+}

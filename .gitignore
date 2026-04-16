@@ -1,0 +1,84 @@
+# Frontend Dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/bun.lockb
+
+# Frontend Build
+frontend/coverage/
+frontend/build/
+
+# Backend Dependencies
+Backend/venv/
+Backend/__pycache__/
+Backend/*.pyc
+Backend/*.pyo
+Backend/env/
+Backend/.venv
+
+# Backend Environment
+Backend/.env
+Backend/.env.local
+Backend/logs/
+Backend/*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+# Frontend Dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/bun.lockb
+
+# Frontend Build
+frontend/coverage/
+frontend/build/
+
+# Backend Dependencies
+Backend/venv/
+Backend/__pycache__/
+Backend/*.pyc
+Backend/*.pyo
+Backend/env/
+Backend/.venv
+
+# Backend Environment
+Backend/.env
+Backend/.env.local
+Backend/logs/
+Backend/*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+
+# Test Coverage
+coverage/
+.nyc_output/
+
+# Misc
+.env.*.local
+*.pem
+*.key
+nul
+Backend/cache/
+_ _ p y c a c h e _ _ /  
+ * . p y c  
